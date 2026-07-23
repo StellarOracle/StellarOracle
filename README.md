@@ -1,42 +1,101 @@
-<h1 align="center"> Hello there! Welcome to my GitHub profile👋</h1>
+# ⚡ Sina Shams (StellarOracle)
+
+::: {align="center"}
+`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%7C+Next.js+%7C+Three.js;Linux+%7C+Cloud+%7C+Automation;Building+NexusGG+and+Oracle" />`{=html}
+
+![Profile
+Views](https://komarev.com/ghpvc/?username=SinaShams8&style=for-the-badge)
+:::
+
+------------------------------------------------------------------------
+
+# 👋 About
+
+``` ts
+const developer = {
+  name: "Sina Shams",
+  alias: "StellarOracle",
+  role: "Full Stack Developer",
+  stack: ["Next.js","React","TypeScript","Python","Node.js"],
+  loves: ["AI","Linux","Three.js","Open Source","Gaming"],
+  building: ["NexusGG","Oracle","Discord Bots"]
+}
+```
+
+## 🛠 Tech Stack
+
+```{=html}
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=FFF&center=true&width=440&height=45&lines=StellarOracle" alt="Typing SVG" />
+```
+`<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,python,tailwind,threejs,tauri,electron,docker,linux,git,github,vercel,mongodb,postgres,supabase,nginx,vscode"/>`{=html}
+```{=html}
 </p>
+```
+
+------------------------------------------------------------------------
+
+# 🚀 Featured Projects
+
+  Project          Description
+  ---------------- ----------------------------------------
+  🎮 NexusGG       Gaming platform inspired by Riot Games
+  🌌 Oracle        Premium portfolio experience
+  🤖 Discord Bot   Automation & statistics
+  ☁ VPS Toolkit    Linux & server automation
+
+------------------------------------------------------------------------
+
+# 📊 GitHub
+
+```{=html}
 <p align="center">
-    <img src="./Oracel.gif"/>
+```
+`<img height="170" src="https://github-readme-stats.vercel.app/api?username=SinaShams8&show_icons=true&theme=tokyonight&hide_border=true"/>`{=html}
+`<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SinaShams8&layout=compact&theme=tokyonight&hide_border=true"/>`{=html}
+```{=html}
 </p>
-
----
-
-### 🌟 About Me:
-- 👨‍💻 I’m a passionate software developer and tech enthusiast.
-- 📫 How to reach me: [Telegram DM](https://t.me/SinaShams8)
-
----
-
-### 🛠️ My Skills & Tech Stack:
-<div align="center">
-<img src="https://iconic-api.onrender.com/dark/python" width="64px" alt="Python" />
-<img src="https://iconic-api.onrender.com/dark/html" width="64px" alt="HTML" />
-<img src="https://iconic-api.onrender.com/dark/nodejs" width="64px" alt="Node.js" />
-<img src="https://iconic-api.onrender.com/dark/yaml" width="64px" alt="YAML" />
-</div>
-
----
-
-### 📈 GitHub Stats:
+```
+```{=html}
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SinaShams8&show_icons=true&theme=dark" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SinaShams8&theme=dark" alt="GitHub Streak" />
+```
+`<img src="https://github-readme-streak-stats.herokuapp.com?user=SinaShams8&theme=tokyonight&hide_border=true"/>`{=html}
+```{=html}
 </p>
-
----
-
-### 🤝 Connect with Me:
+```
+```{=html}
 <p align="center">
-  <a href="https://linkedin.com/in/your-linkedin-profile" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/your-twitter-handle" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-  <a href="https://stackoverflow.com/users/your-stackoverflow-id" target="_blank"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" /></a>
+```
+`<img src="https://github-readme-activity-graph.vercel.app/graph?username=SinaShams8&theme=tokyo-night&hide_border=true"/>`{=html}
+```{=html}
 </p>
+```
 
----
+------------------------------------------------------------------------
+
+# 🐍 Contribution Snake
+
+``` yaml
+Enable GitHub Action:
+Platane/snk
+output/github-contribution-grid-snake-dark.svg
+```
+
+------------------------------------------------------------------------
+
+# 🌐 Connect
+
+-   Telegram: https://t.me/SinaShams8
+-   GitHub: https://github.com/SinaShams8
+
+------------------------------------------------------------------------
+
+``` text
+SYSTEM STATUS
+
+CPU         ████████████ 100%
+Creativity  ████████████ 100%
+Coffee      ████████░░░░ 70%
+Ideas       ████████████ ∞
+
+> Ready for the next project...
+```
