@@ -20,49 +20,38 @@
 
 # <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"> Hey, I'm Sina Shams
 
-```typescript
-class StellarOracle {
+<table>
+<tr>
 
-    readonly alias = "StellarOracle";
+<td width="50%">
 
-    readonly role = "Full Stack Developer";
+### 👨‍💻 About
 
-    readonly languages = [
-        "TypeScript",
-        "JavaScript",
-        "Python",
-        "C#"
-    ];
+- 🔭 Building **NexusGG**
+- 🌌 Creating **Oracle**
+- ⚡ Love Linux & AI
+- 🚀 Always learning
 
-    readonly frontend = [
-        "Next.js",
-        "React",
-        "TailwindCSS",
-        "Three.js",
-        "Framer Motion"
-    ];
+</td>
 
-    readonly backend = [
-        "Node.js",
-        "Express",
-        "Supabase",
-        "MongoDB",
-        "PostgreSQL"
-    ];
+<td width="50%">
 
-    readonly devops = [
-        "Linux",
-        "Docker",
-        "Nginx",
-        "VPS",
-        "Cloudflare"
-    ];
-
-    readonly currentProjects = [
-        "🎮 NexusGG",
-        "🌌 Oracle",
-        "🤖 AI Tools",
-        "⚡ Discord Systems"
-    ];
-
+```ts
+const me = {
+  code: [
+    "TypeScript",
+    "Python",
+    "Node"
+  ],
+  tools: [
+    "Next.js",
+    "React",
+    "Docker"
+  ]
 }
+```
+
+</td>
+
+</tr>
+</table>
