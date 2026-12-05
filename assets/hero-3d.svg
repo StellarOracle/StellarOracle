@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="100%" height="250" role="img" aria-label="Stellar Oracle 3D Hero Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04050B"/>
+      <stop offset="55%" stop-color="#0A1024"/>
+      <stop offset="100%" stop-color="#060914"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+    <linearGradient id="gridGlow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.08"/>
+    </linearGradient>
+    <radialGradient id="nebulaGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#4F46E5" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#04050B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="facetLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="facetMid" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="facetDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#020617" stop-opacity="0.88"/>
+    </linearGradient>
+    <filter id="cyanGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="878" height="248" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Main Card Backdrop -->
+  <rect x="1" y="1" width="878" height="248" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Nebula Glow Behind 3D Core -->
+    <circle cx="670" cy="122" r="170" fill="url(#nebulaGlow)"/>
+    <circle cx="140" cy="60" r="140" fill="url(#nebulaGlow)" opacity="0.35"/>
+
+    <!-- 3D Perspective Grid Floor -->
+    <g stroke="url(#gridGlow)" stroke-width="0.9" opacity="0.65">
+      <!-- Horizon -->
+      <line x1="0" y1="168" x2="880" y2="168" stroke="#00E5FF" stroke-opacity="0.32" stroke-width="1"/>
+      <!-- Horizontal Depth Lines -->
+      <line x1="0" y1="175" x2="880" y2="175"/>
+      <line x1="0" y1="184" x2="880" y2="184"/>
+      <line x1="0" y1="196" x2="880" y2="196"/>
+      <line x1="0" y1="211" x2="880" y2="211"/>
+      <line x1="0" y1="230" x2="880" y2="230"/>
+      <!-- Converging Perspective Rays toward (670, 128) -->
+      <line x1="670" y1="168" x2="670" y2="250"/>
+      <line x1="620" y1="168" x2="540" y2="250"/>
+      <line x1="570" y1="168" x2="400" y2="250"/>
+      <line x1="520" y1="168" x2="250" y2="250"/>
+      <line x1="470" y1="168" x2="90" y2="250"/>
+      <line x1="420" y1="168" x2="-70" y2="250"/>
+      <line x1="720" y1="168" x2="800" y2="250"/>
+      <line x1="770" y1="168" x2="940" y2="250"/>
+      <line x1="820" y1="168" x2="1080" y2="250"/>
+    </g>
+
+    <!-- Subtle Starfield -->
+    <g fill="#E0F2FE" opacity="0.7">
+      <circle cx="72" cy="42" r="1.1"/>
+      <circle cx="210" cy="28" r="1.4" fill="#00E5FF"/>
+      <circle cx="342" cy="54" r="1"/>
+      <circle cx="465" cy="34" r="1.3"/>
+      <circle cx="525" cy="76" r="0.9" fill="#818CF8"/>
+      <circle cx="792" cy="40" r="1.4" fill="#00E5FF"/>
+      <circle cx="835" cy="94" r="1"/>
+      <circle cx="545" cy="142" r="1.1"/>
+      <circle cx="418" cy="138" r="1.2" fill="#00E5FF"/>
+    </g>
+
+    <!-- 3D Holographic Gyroscope & Faceted Polyhedron Core -->
+    <g transform="translate(670, 118)">
+      <!-- Outer Tilted 3D Orbital Ring 1 -->
+      <g transform="rotate(-24)">
+        <ellipse cx="0" cy="0" rx="108" ry="30" fill="none" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="14 6 4 6"/>
+        <ellipse cx="0" cy="0" rx="108" ry="30" fill="none" stroke="#818CF8" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="28 180">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+        </ellipse>
+        <circle cx="0" cy="0" r="3.8" fill="#00E5FF" filter="url(#cyanGlow)">
+          <animateMotion dur="7s" repeatCount="indefinite" path="M 108,0 A 108,30 0 1,1 -108,0 A 108,30 0 1,1 108,0"/>
+        </circle>
+      </g>
+
+      <!-- Outer Tilted 3D Orbital Ring 2 -->
+      <g transform="rotate(28)">
+        <ellipse cx="0" cy="0" rx="94" ry="26" fill="none" stroke="#6366F1" stroke-opacity="0.65" stroke-width="1.3" stroke-dasharray="8 5"/>
+        <circle cx="0" cy="0" r="3.2" fill="#A5B4FC" filter="url(#cyanGlow)">
+          <animateMotion dur="9s" repeatCount="indefinite" path="M -94,0 A 94,26 0 1,0 94,0 A 94,26 0 1,0 -94,0"/>
+        </circle>
+      </g>
+
+      <!-- Vertical Meridian Ring 3 -->
+      <g transform="rotate(74)">
+        <ellipse cx="0" cy="0" rx="78" ry="22" fill="none" stroke="#22D3EE" stroke-opacity="0.35" stroke-width="1"/>
+      </g>
+
+      <!-- Floating 3D Faceted Icosahedron Crystal -->
+      <g filter="url(#cyanGlow)">
+        <animateTransform attributeName="transform" type="translate" values="0,-6; 0,6; 0,-6" dur="4.8s" repeatCount="indefinite"/>
+        <!-- Facets -->
+        <polygon points="0,-54 44,-22 0,-10" fill="url(#facetLight)" stroke="#00E5FF" stroke-width="1.1"/>
+        <polygon points="0,-54 -44,-22 0,-10" fill="url(#facetMid)" stroke="#00E5FF" stroke-width="1.1"/>
+        <polygon points="44,-22 44,24 0,-10" fill="url(#facetMid)" stroke="#38BDF8" stroke-width="1"/>
+        <polygon points="-44,-22 -44,24 0,-10" fill="url(#facetDark)" stroke="#6366F1" stroke-width="1"/>
+        <polygon points="0,-10 44,24 0,54" fill="url(#facetDark)" stroke="#00E5FF" stroke-width="1.1"/>
+        <polygon points="0,-10 -44,24 0,54" fill="url(#facetMid)" stroke="#6366F1" stroke-width="1.1"/>
+        <polygon points="44,-22 44,24 18,3" fill="none" stroke="#00E5FF" stroke-opacity="0.35" stroke-width="0.8"/>
+        <!-- Inner Energy Core -->
+        <polygon points="0,-24 20,0 0,24 -20,0" fill="#00E5FF" fill-opacity="0.24" stroke="#E0F2FE" stroke-width="1">
+          <animateTransform attributeName="transform" type="rotate" values="0;360" dur="18s" repeatCount="indefinite"/>
+        </polygon>
+        <circle cx="0" cy="0" r="4.5" fill="#FFFFFF" opacity="0.95"/>
+      </g>
+    </g>
+
+    <!-- Left HUD Framing Brackets -->
+    <g stroke="#00E5FF" stroke-width="1.6" fill="none" opacity="0.72">
+      <path d="M 24 40 L 24 24 L 44 24"/>
+      <path d="M 24 210 L 24 226 L 44 226"/>
+      <path d="M 856 40 L 856 24 L 836 24"/>
+      <path d="M 856 210 L 856 226 L 836 226"/>
+    </g>
+
+    <!-- Typography & Identity -->
+    <g transform="translate(46, 52)">
+      <rect x="0" y="0" width="224" height="22" rx="4" fill="#0F172A" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1"/>
+      <text x="11" y="15" fill="#00E5FF" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="700" letter-spacing="1.4">◆ STELLAR ORACLE // CORE</text>
+
+      <text x="0" y="72" fill="url(#titleGrad)" filter="url(#cyanGlow)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="42" font-weight="800" letter-spacing="2.5">STELLAR ORACLE</text>
+
+      <text x="2" y="102" fill="#94A3B8" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="13.5" font-weight="600" letter-spacing="1.2">SINA SHAMS  •  FULL STACK  •  AI ENGINEER</text>
+
+      <!-- Accent Divider -->
+      <rect x="2" y="120" width="320" height="2" rx="1" fill="url(#borderGrad)"/>
+
+      <!-- Compact Capability Pills (SVG Native) -->
+      <g transform="translate(2, 136)" font-family="'JetBrains Mono', 'Fira Code', monospace" font-size="11" font-weight="600">
+        <rect x="0" y="0" width="82" height="24" rx="5" fill="#0B132B" stroke="#38BDF8" stroke-opacity="0.45"/>
+        <text x="41" y="16" text-anchor="middle" fill="#BAE6FD">3D WEBGL</text>
+
+        <rect x="92" y="0" width="88" height="24" rx="5" fill="#0B132B" stroke="#6366F1" stroke-opacity="0.55"/>
+        <text x="136" y="16" text-anchor="middle" fill="#C7D2FE">NEXT / TS</text>
+
+        <rect x="190" y="0" width="96" height="24" rx="5" fill="#0B132B" stroke="#00E5FF" stroke-opacity="0.45"/>
+        <text x="238" y="16" text-anchor="middle" fill="#67E8F9">AI SYSTEMS</text>
+
+        <rect x="296" y="0" width="94" height="24" rx="5" fill="#0B132B" stroke="#818CF8" stroke-opacity="0.45"/>
+        <text x="343" y="16" text-anchor="middle" fill="#E0E7FF">LINUX/OPS</text>
+      </g>
+    </g>
+  </g>
+</svg>

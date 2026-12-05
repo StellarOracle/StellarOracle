@@ -1,0 +1,18 @@
+{
+  "name": "stellar-oracle",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GitHub profile README repository for Stellar Oracle (Sina Shams).",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check public/scene3d.js",
+    "start": "node server.js",
+    "lint": "node --check server.js && node --check public/scene3d.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "marked": "^15.0.7",
+    "three": "^0.187.0"
+  }
+}

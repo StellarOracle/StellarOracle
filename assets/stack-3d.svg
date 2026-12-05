@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 148" width="100%" height="148" role="img" aria-label="3D Isometric Tech Stack">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+    </linearGradient>
+    <linearGradient id="beamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#00E5FF" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.15"/>
+    </linearGradient>
+    <linearGradient id="cubeTopCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="cubeTopIndigo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="146" rx="12" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="20" y="22" fill="#64748B" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.4">// 3D ISOMETRIC STACK MATRIX</text>
+
+  <!-- Neon Data Bus Line -->
+  <line x1="58" y1="74" x2="822" y2="74" stroke="url(#beamGrad)" stroke-width="2"/>
+
+  <!-- 1: TypeScript -->
+  <g transform="translate(65, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="0s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#00E5FF" fill-opacity="0.14"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopCyan)" stroke="#67E8F9" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#04101C" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">TS</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">TypeScript</text>
+  </g>
+
+  <!-- 2: Next.js -->
+  <g transform="translate(172, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="0.3s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#6366F1" fill-opacity="0.16"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopIndigo)" stroke="#A5B4FC" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800">NEXT</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#C7D2FE" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">Next.js</text>
+  </g>
+
+  <!-- 3: React -->
+  <g transform="translate(279, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="0.6s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#00E5FF" fill-opacity="0.14"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopCyan)" stroke="#67E8F9" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#04101C" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800">JSX</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">React</text>
+  </g>
+
+  <!-- 4: Three.js -->
+  <g transform="translate(386, 74)">
+    <g filter="url(#softGlow)">
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="0.9s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#00E5FF" fill-opacity="0.22"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopIndigo)" stroke="#00E5FF" stroke-width="1.1"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#00E5FF" stroke-opacity="0.65" stroke-width="0.9"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="0.9"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">3D</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#67E8F9" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700">Three.js</text>
+  </g>
+
+  <!-- 5: Python -->
+  <g transform="translate(493, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="1.2s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#00E5FF" fill-opacity="0.14"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopCyan)" stroke="#67E8F9" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#04101C" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">PY</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">Python</text>
+  </g>
+
+  <!-- 6: AI / Agents -->
+  <g transform="translate(600, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="1.5s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#6366F1" fill-opacity="0.16"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopIndigo)" stroke="#A5B4FC" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="800">AI</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#C7D2FE" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">AI Auto</text>
+  </g>
+
+  <!-- 7: Linux -->
+  <g transform="translate(707, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="1.8s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#00E5FF" fill-opacity="0.14"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopCyan)" stroke="#67E8F9" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#04101C" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800">SH</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#BAE6FD" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">Linux</text>
+  </g>
+
+  <!-- 8: Cloud / Docker -->
+  <g transform="translate(814, 74)">
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0,-3; 0,3; 0,-3" dur="3.4s" begin="2.1s" repeatCount="indefinite"/>
+      <ellipse cx="0" cy="34" rx="22" ry="6" fill="#6366F1" fill-opacity="0.16"/>
+      <polygon points="0,-24 24,-10 0,4 -24,-10" fill="url(#cubeTopIndigo)" stroke="#A5B4FC" stroke-width="0.9"/>
+      <polygon points="-24,-10 0,4 0,28 -24,14" fill="url(#cubeLeft)" stroke="#818CF8" stroke-opacity="0.45" stroke-width="0.8"/>
+      <polygon points="0,4 24,-10 24,14 0,28" fill="url(#cubeRight)" stroke="#818CF8" stroke-opacity="0.3" stroke-width="0.8"/>
+      <text x="0" y="-7" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="800">OPS</text>
+    </g>
+    <text x="0" y="54" text-anchor="middle" fill="#C7D2FE" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="600">Cloud</text>
+  </g>
+</svg>
